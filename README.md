@@ -1,0 +1,31 @@
+# KapiLessonFlow – plan lekcji na rzutniku
+
+**Aplikacja: https://app.cappysoft.pl/KapiLessonFlow/**
+
+Narzędzie dla nauczyciela. Układasz etapy lekcji, a na rzutniku kapibara idzie po ścieżce razem z zegarem. Klasa widzi, co robi teraz i co będzie potem.
+
+Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakładać konta. Aplikacja działa po polsku i po angielsku.
+
+## Co jest w środku
+
+- **Plan:** pięć gotowych układów lekcji, biblioteka etapów, wklejanie listy punktów, opisy, linki i obrazki.
+- **Oś czasu:** przeciąganie zmienia kolejność, a brzeg etapu jego długość. Widać, czy plan mieści się w lekcji.
+- **Prowadzenie:** zegar etapu i lekcji, +1, +2 i +5 minut, ostrzeżenie o dzwonku i skracanie kolejnych etapów jednym przyciskiem.
+- **Mały pasek:** osobne okienko z zegarem, gdy na ekranie jest inna strona.
+- **Raport:** plan obok prawdziwych czasów i podpowiedzi, które etapy zwykle się wydłużają.
+- **Wydruk:** plan na jednej stronie, z notatkami albo bez.
+
+Notatek nauczyciela nie ma na rzutniku. Lekcja nie przepada po odświeżeniu strony.
+
+## Dane
+
+Plany i czasy lekcji zostają w przeglądarce na tym komputerze. Nic nie jest wysyłane. Na inny komputer przenosi się je plikiem, który można zabezpieczyć hasłem.
+
+## Testy
+
+    node tools/test.js
+    node tools/przegladarka.js
+
+Drugi wymaga Chrome. `node tools/ogladanie.js` zapisuje zrzuty ekranów w `tools/out`.
+
+Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl/)
