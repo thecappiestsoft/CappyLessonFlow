@@ -1,5 +1,7 @@
 # CappyLessonFlow – plan lekcji na rzutniku
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyLessonFlow na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappylessonflow/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyLessonFlow/**
 
 Narzędzie dla nauczyciela. Układasz etapy lekcji, a na rzutniku kapibara idzie po ścieżce razem z zegarem. Klasa widzi, co robi teraz i co będzie potem.
