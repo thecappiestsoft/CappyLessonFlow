@@ -1,4 +1,4 @@
-/* KapiLessonFlow – przebieg lekcji, przenoszenie nadwyżki, raport i wczytywanie planu z tekstu. Bez ekranu, działa też w Node. */
+/* CappyLessonFlow – przebieg lekcji, przenoszenie nadwyżki, raport i wczytywanie planu z tekstu. Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const F = {}, MIN = 60000;
