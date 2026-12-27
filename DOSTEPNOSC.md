@@ -24,11 +24,11 @@ Błędy WCAG w axe przed i po poprawkach: 44 → 0. Liczone łącznie na wszystk
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
 - [x] Zwiększone odstępy tekstu nie psują układu (1.4.12)
 - [x] Cele kliknięcia co najmniej 24 px (2.5.8)
+- [x] Obrazek etapu ma pole na własny opis (1.1.1)
+- [x] Mały pasek w osobnym oknie ma język, tytuł i ogłasza nowy etap oraz koniec czasu (3.1.1, 4.1.3)
 
 ## Do zrobienia
 
-- [ ] Obrazek etapu ma tylko ogólny opis („Obrazek do etapu: …”). Potrzebne jest pole na własny opis (1.1.1).
-- [ ] Mały pasek w osobnym oknie: nie był sprawdzany z czytnikiem ekranu.
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
